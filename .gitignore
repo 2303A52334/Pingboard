@@ -1,0 +1,22 @@
+node_modules/
+dist/
+dist-tsc/
+build/
+.env
+.env.local
+.env.*.local
+*.log
+.DS_Store
+
+# Frontend
+packages/frontend/dist/
+packages/frontend/node_modules/
+
+# Backend
+packages/backend/dist/
+packages/backend/node_modules/
+packages/backend/drizzle/
+
+# Shared
+packages/shared/dist/
+packages/shared/node_modules/
